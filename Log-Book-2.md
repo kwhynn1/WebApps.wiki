@@ -9,6 +9,7 @@ is entered.
 
 [Task 1](https://github.com/kwhynn1/WebApps/tree/main/LogBook2)     
 
+Screenshot
 ![](https://github.com/kwhynn1/WebApps/blob/main/LogBook2/imgs/1.PNG)
 
 

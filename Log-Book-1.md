@@ -8,7 +8,7 @@ Git is a version control system that is used to track changes in projects used b
 
 2. What is commit, push and pull
 
-A commit is a 
+A commit is a snapshot of your project's working directory at a specific point in time, taken by a specific author.
 
 A push is the sending of the changes that is made to the local repository based on the online version. 
 

@@ -11,7 +11,7 @@ is entered.
 
 Screenshot <br>
 
-![](https://github.com/kwhynn1/WebApps/blob/main/LogBook2/imgs/1.PNG)
+![screenshot](https://github.com/kwhynn1/WebApps/blob/main/Email/imgs/1.PNG)
 
 
 ## Task 2 (4 marks)

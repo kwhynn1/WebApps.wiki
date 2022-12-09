@@ -34,9 +34,7 @@ Provide suitable evidence in the form of screenshots that you have:
 3. Scaffolded a model
 4. Added your three favourite movies
 
-Screenshot your code and working UI where appropriate
-
-[Task 1](https://github.com/kwhynn1/WebApps/tree/main/MvcMovie)     
+[Task 2](https://github.com/kwhynn1/WebApps/tree/main/MvcMovie)     
 
 Screenshot <br>
 

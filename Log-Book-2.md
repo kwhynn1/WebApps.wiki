@@ -9,8 +9,6 @@ is entered.
 
 [Task 1](https://github.com/kwhynn1/WebApps/tree/main/Email)     
 
-Screenshot <br>
-
 ![screenshot](https://github.com/kwhynn1/WebApps/blob/main/Email/imgs/1.PNG)
 
 
@@ -19,8 +17,6 @@ Screenshot <br>
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
 [Task 2](https://github.com/kwhynn1/WebApps/tree/main/CurrencyConverter) 
-
-Screenshot <br>
 
 ![screenshot](https://github.com/kwhynn1/WebApps/blob/main/CurrencyConverter/Screenshot/ss.PNG)
 

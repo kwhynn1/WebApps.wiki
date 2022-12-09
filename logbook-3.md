@@ -83,6 +83,8 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
+<p> </p>
+
 [INSERT ANSWER HERE]
 
 ## Question 6 (6 marks)
@@ -92,12 +94,15 @@ Research the following concepts and explain in your own words what they are and 
 - Model First (creating an ERD Diagram first)
 - Code First
 
-(Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
+<p>
+Database first means that the code will be created from an existing database.
+Model first means that you define your model and the database is generated from that.
+Code first means that you focus on your domain classes and start creating classes from that then design your database.
+</p>
 
-[INSERT ANSWER HERE]
+
 
 ## Question 7 (2 mark): 
 
 Which of the approaches are we using in the ASP.NET tutorials?
-
-[INSERT ANSWER HERE]
+<p> We are using the code first</p>

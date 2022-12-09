@@ -60,11 +60,11 @@ This means that the int value is nullable.  This means that the int value can be
 <p>The MVC design pattern is architectural pattern that is used to design interfaces and the structure of an application. It divides the application into three parts called Models, Views, and Controllers. The model part deals deals with the application information only which is the logic and rules for the application. The view deals with how the data is shown by the application. The controller is used to manipulate the model which helps to update the view.  Most of the work is done by the controller. </p>
 
 2. Razor syntax, Using C# mixed with html in your Views/Pages?
+<p>Razor Syntax is for adding server based code to your pages. The main goal is to add server code to previous code like html and CSS. The server will run the code first before sending the page to the browser.</p>
+
 
 3. The MVVM design pattern used by Razor Pages
-The MVVM model can be explained using the two parts called the controllers and view models. The controllers are objects that handle all requests for a page or a function on the website. The view model that represents the data and the behaviour of that view. One main feature of the view model is that can update automatically to show changes.
+<p>The MVVM model can be explained using the two parts called the controllers and view models. The controllers are objects that handle all requests for a page or a function on the website. The view model that represents the data and the behaviour of that view. One main feature of the view model is that can update automatically to show changes.</p>
  
 4. Explain Dependancy Injection
 <p>Is design pattern in which an object or function receives other objects or functions that it depends on.</P>
-
-[INSERT ANSWERS HERE]

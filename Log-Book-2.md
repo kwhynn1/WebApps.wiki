@@ -27,10 +27,8 @@ Screenshot <br>
 ## Question 3 (2 markS)
 
 Explain the difference between client-side code and server-side code.
-
-[INSERT ANSWER HERE]
+<p>The difference is that client side runs on the browser while server side runs on the server.</p>
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
-
-[INSERT ANSWER HERE]
+<p>A database is used to store information for a web application. This information can be retrieved and modified using server side code.</p>

@@ -23,7 +23,7 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 ## Question 3 (2 markS)
 
 Explain the difference between client-side code and server-side code.
-<p>The difference is that client side runs on the browser while server side runs on the server.</p>
+<p>The difference is that client side code runs on the browser while server side code runs on the server. Client side is HTML and CSS while server is JAVA and SQL></p>
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?

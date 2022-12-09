@@ -61,4 +61,4 @@ Migrations:
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
 
-[[screenshots](https://github.com/kwhynn1/WebApps/tree/main/task%204) ](https://github.com/kwhynn1/WebApps/tree/main/task%205)
+[[screenshots](https://github.com/kwhynn1/WebApps/tree/main/task%205) 

@@ -36,8 +36,13 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Task 1](https://github.com/kwhynn1/WebApps/tree/main/MvcMovie)     
+
+Screenshot <br>
+
+![movies](https://github.com/kwhynn1/WebApps/blob/main/MvcMovie/Screenshot/movie.PNG)
+![model & scaffolding](https://github.com/kwhynn1/WebApps/blob/main/MvcMovie/Screenshot/m%20%26%20s.PNG)
+
 
 ## Task 3 Razor Pages Contoso (10 marks)
 

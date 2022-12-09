@@ -13,10 +13,13 @@ Provide suitable evidence in the form of screenshots that you have:
 3. Scaffolded the model 
 4. Added your 3 favourite movies
 
-Screenshot your code and working UI where appropriate
+[Task 1](https://github.com/kwhynn1/WebApps/tree/main/RazorPagesMovie)     
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+Screenshot <br>
+
+![movies](https://github.com/kwhynn1/WebApps/blob/main/RazorPagesMovie/screenshot/movies.PNG)
+![model & scaffolding](https://github.com/kwhynn1/WebApps/blob/main/RazorPagesMovie/screenshot/model%20%26%20s.PNG)
+![app working](https://github.com/kwhynn1/WebApps/blob/main/RazorPagesMovie/screenshot/app.PNG)
 
  
 ## Task 2 MVC Movies (8 Marks)

@@ -3,7 +3,7 @@
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
-[INSERT ANSWER HERE]
+<p> ASP.NET Scaffolding  is a code generation function for ASP.Net applications. Devleopers use it when they want to add code that will interact with data models. If you use scaffolding a few pages will be generated like create, delete, etc.</p>
 
 ## Task 2 (8 marks) – Showing Related Data
 
@@ -13,11 +13,14 @@ Research and explain what ASP.NET Scaffolding is and why it is useful
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+[Task 1](https://github.com/kwhynn1/WebApps/tree/main/ContosoUniversity%20-%20course%20details)   
+[screenshots](https://github.com/kwhynn1/WebApps/tree/main/ContosoUniversity%20-%20course%20details/Screenshot)  
 
 ## Question 3 (4 marks) Overposting
 
 Explain what over posting is and how to protect against it.
+
+<p>Overposting is a form of attack used on websites. It used to change values that are you not supposed to. A way to prevent this is to use TryUpdateModel to update fields with posted values because it prevents overposting. </p>
 
 ## Task 4 (20 marks) – Sort and Filter
 

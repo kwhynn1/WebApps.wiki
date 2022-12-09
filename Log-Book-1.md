@@ -65,6 +65,6 @@ This means that the int value is nullable.  This means that the int value can be
 The MVVM model can be explained using the two parts called the controllers and view models. The controllers are objects that handle all requests for a page or a function on the website. The view model that represents the data and the behaviour of that view. One main feature of the view model is that can update automatically to show changes.
  
 4. Explain Dependancy Injection
-Is design pattern in which an object or function receives other objects or functions that it depends on. 
+<p>Is design pattern in which an object or function receives other objects or functions that it depends on.</P>
 
 [INSERT ANSWERS HERE]

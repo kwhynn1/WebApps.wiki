@@ -18,9 +18,11 @@ Screenshot <br>
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+[Task 2](https://github.com/kwhynn1/WebApps/tree/main/CurrencyConverter) 
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+Screenshot <br>
+
+![screenshot](https://github.com/kwhynn1/WebApps/blob/main/CurrencyConverter/Screenshot/ss.PNG)
 
 ## Question 3 (2 markS)
 

@@ -42,7 +42,7 @@ Bootstrap is CSS framework that is used to create websites. The Bootstrap librar
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-It would not be good to recreate this function becuase the function is already created and this would be a waste of development time.
+It would not be good to recreate this function because the function is already created and this would be a waste of development time. The ASP.NET Core Identity has this function.
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
@@ -56,9 +56,16 @@ This means that the int value is nullable.  This means that the int value can be
 
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
-1. MVC design pattern and the different roles of Models, Views, and Controllers. 
+1. MVC design pattern and the different roles of Models, Views, and Controllers.
+
+The MVC design pattern is architectural pattern that is used to design interfaces and the structure of an application. It divides the application into three parts called Models, Views, and Controllers. The model part deals deals with the application information only which is the logic and rules for the application. The view deals with how the data is shown by the application. The controller is used to manipulate the model which helps to update the view.  Most of the work is done by the controller. 
+
 2. Razor syntax, Using C# mixed with html in your Views/Pages?
+
 3. The MVVM design pattern used by Razor Pages
+The MVVM model can be explained using the two parts called the controllers and view models. The controllers are objects that handle all requests for a page or a function on the website. The view model that represents the data and the behaviour of that view. One main feature of the view model is that can update automatically to show changes.
+ 
 4. Explain Dependancy Injection
+Is design pattern in which an object or function receives other objects or functions that it depends on. 
 
 [INSERT ANSWERS HERE]

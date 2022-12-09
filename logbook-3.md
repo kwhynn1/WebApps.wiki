@@ -59,26 +59,6 @@ Provide suitable evidence in the form of screenshots that you have:
 [Task 3](https://github.com/kwhynn1/WebApps/tree/main/MvcMovie)     
 ![students](https://github.com/kwhynn1/WebApps/blob/main/ContosoUniversity/screenshots/s.PNG)
 
-
-## Task 4 MVC Contoso (10 marks)
-
-Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
-
-[ASP.NET Core 6.0 MVC Contoso Tutorial](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/intro?view=aspnetcore-6.0)
-
-Provide suitable evidence in the form of screenshots that you have:
-5. Successfully setup the ASP.NET core web app
-6. Configured a model
-7. Scaffolded the model 
-8. Initialised a database and seeded the database 
-
-Use test data where the first five student names are people you know.
-
-Screenshot your code and working UI where appropriate
-
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
-
 ## Question 5 (1 mark)
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
@@ -97,7 +77,6 @@ Database first means that the code will be created from an existing database.
 Model first means that you define your model and the database is generated from that.
 Code first means that you focus on your domain classes and start creating classes from that then design your database.
 </p>
-
 
 
 ## Question 7 (2 mark): 

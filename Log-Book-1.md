@@ -57,8 +57,7 @@ This means that the int value is nullable.  This means that the int value can be
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
 1. MVC design pattern and the different roles of Models, Views, and Controllers.
-
-The MVC design pattern is architectural pattern that is used to design interfaces and the structure of an application. It divides the application into three parts called Models, Views, and Controllers. The model part deals deals with the application information only which is the logic and rules for the application. The view deals with how the data is shown by the application. The controller is used to manipulate the model which helps to update the view.  Most of the work is done by the controller. 
+<p>The MVC design pattern is architectural pattern that is used to design interfaces and the structure of an application. It divides the application into three parts called Models, Views, and Controllers. The model part deals deals with the application information only which is the logic and rules for the application. The view deals with how the data is shown by the application. The controller is used to manipulate the model which helps to update the view.  Most of the work is done by the controller. </p>
 
 2. Razor syntax, Using C# mixed with html in your Views/Pages?
 

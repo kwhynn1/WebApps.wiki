@@ -33,7 +33,9 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+
+[Task 4](https://github.com/kwhynn1/WebApps/tree/main/ContosoUniversity%20-%20sort)   
+[screenshots](https://github.com/kwhynn1/WebApps/tree/main/ContosoUniversity%20-%20sort/screenshot)  
 
 ## Task 5 (20 marks) – Tutorial Work
 

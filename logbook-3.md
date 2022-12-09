@@ -56,12 +56,9 @@ Provide suitable evidence in the form of screenshots that you have:
 7. Scaffolded the model 
 8. Initialised a database and seeded the database
 
-Use test data where the first five student names are people you know.
+[Task 3](https://github.com/kwhynn1/WebApps/tree/main/MvcMovie)     
+![students](https://github.com/kwhynn1/WebApps/blob/main/ContosoUniversity/screenshots/s.PNG)
 
-Screenshot your code and working UI where appropriate
-
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
 ## Task 4 MVC Contoso (10 marks)
 
